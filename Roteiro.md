@@ -1,4 +1,3 @@
-# Roteiro
 
 1. Implementar o método que escreve o prompt de linha de comando do shell, que indica qual o usuário está utilizando e qual o diretório de trabalho atual. O prompt do shell é da forma “login#UID:workdir>”. Como exemplo, se tiver um usuário cujo UID é 1337, nome de login é “alunos2012”, e o diretório atual de trabalho do processo do shell é “/home/shared/”, o prompt será da seguinte forma: alunos2012#1337:/home/shared/%
 
